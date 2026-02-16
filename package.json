@@ -1,0 +1,16 @@
+{
+  "name": "medtrack",
+  "version": "1.0.0",
+  "description": "Medicine Tracker - Track medicines, appointments & medical expenses",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && NODE_ENV=production node index.js",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
